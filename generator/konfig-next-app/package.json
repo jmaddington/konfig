@@ -41,7 +41,7 @@
     "@types/react": "18.2.8",
     "@types/react-dom": "18.2.4",
     "ajv-draft-04": "^1.0.0",
-    "axios": "^1.4.0",
+    "axios": "^1.13.5",
     "camelcase": "^8.0.0",
     "chroma-js": "^2.4.2",
     "clone": "^2.1.2",

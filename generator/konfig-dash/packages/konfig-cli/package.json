@@ -31,7 +31,7 @@
     "@stoplight/spectral-cli": "^6.6.0",
     "@stoplight/types": "13.6.0",
     "@useoptic/optic": "^0.35.10",
-    "ajv": "^8.12.0",
+    "ajv": "^8.18.0",
     "axios": "0.27.2",
     "boxen": "5.1.2",
     "camelcase": "5.3.1",

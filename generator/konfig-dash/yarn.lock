@@ -17705,6 +17705,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"debug@npm:^4.4.0":
+  version: 4.4.3
+  resolution: "debug@npm:4.4.3"
+  dependencies:
+    ms: ^2.1.3
+  peerDependenciesMeta:
+    supports-color:
+      optional: true
+  checksum: d79136ec6c83ecbefd0f6a5593da6a9c91ec4d7ddc4b54c883d6e71ec9accb5f67a1a5e96d00a328196b5b5c86d365e98d8a3a70856aaf16b4e7b1985e67f5a6
+  languageName: node
+  linkType: hard
+
 "debuglog@npm:^1.0.1":
   version: 1.0.1
   resolution: "debuglog@npm:1.0.1"
@@ -27774,7 +27786,7 @@ __metadata:
     semver: ^7.3.8
     shelljs: ^0.8.5
     shx: ^0.3.3
-    simple-git: ^3.17.0
+    simple-git: ^3.32.3
     string-replace-async: 2.0.0
     table: ^6.8.1
     tar: ^6.1.12
@@ -36417,14 +36429,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"simple-git@npm:^3.17.0":
-  version: 3.17.0
-  resolution: "simple-git@npm:3.17.0"
+"simple-git@npm:^3.32.3":
+  version: 3.33.0
+  resolution: "simple-git@npm:3.33.0"
   dependencies:
     "@kwsites/file-exists": ^1.1.1
     "@kwsites/promise-deferred": ^1.1.1
-    debug: ^4.3.4
-  checksum: cef68a1f3d97c5910f301c0a484ad20d8d105cd788a8bb1b3370b5fab8dfb9e44db52fa9fce008813efb66be5e0c6870420588360ca5dfc420987d0721cd0647
+    debug: ^4.4.0
+  checksum: 463e91f3ee04b7fc445284c64502a4ee3d607f626f18c8bcc036815a30fe178d2216976e683c6368edd7b3093801d6e534deeb8e700a4863a76ef23f881a0712
   languageName: node
   linkType: hard
 

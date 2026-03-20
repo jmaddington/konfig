@@ -1210,9 +1210,9 @@ finalhandler@1.2.0:
     unpipe "~1.0.0"
 
 flatted@^3.2.7:
-  version "3.2.9"
-  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.2.9.tgz#7eb4c67ca1ba34232ca9d2d93e9886e611ad7daf"
-  integrity sha512-36yxDn5H7OFZQla0/jFJmbIKTdZAQHngCedGxiMmpNfEZM0sdEeT+WczLQrjK6D7o2aiyLYDnkw0R3JK0Qv1RQ==
+  version "3.4.2"
+  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.4.2.tgz#f5c23c107f0f37de8dbdf24f13722b3b98d52726"
+  integrity sha512-PjDse7RzhcPkIJwy5t7KPWQSZ9cAbzQXcafsetQoD7sOJRQlGikNbx7yZp2OotDnJyrDcbyRq3Ttb18iYOqkxA==
 
 follow-redirects@^1.14.9:
   version "1.15.3"
@@ -1670,8 +1670,24 @@ konfig-kill-port@^2.1.1:
     shell-exec "1.0.2"
 
 "konfig-lib@link:../konfig-dash/packages/konfig-lib":
-  version "0.0.0"
-  uid ""
+  version "1.37.14"
+  dependencies:
+    "@apidevtools/swagger-parser" "^10.1.0"
+    "@stoplight/json-ref-resolver" "^3.1.5"
+    camelcase "5.3.1"
+    chroma-js "^2.4.2"
+    deep-equal "^2.2.1"
+    fs-extra "^10.1.0"
+    js-yaml "^4.1.0"
+    json-stable-stringify "^1.0.2"
+    jsonpath-plus "^7.2.0"
+    konfig-swagger2openapi "workspace:*"
+    konfig-zod-to-openapi "workspace:*"
+    mdast-util-from-markdown "0.8.5"
+    merge-anything "^5.1.4"
+    openapi-types "^12.1.0"
+    yaml "^2.2.1"
+    zod "^3.20.2"
 
 "konfig-swagger2openapi@workspace:*":
   version "7.0.68"

@@ -27783,7 +27783,7 @@ __metadata:
     tslib: ^2.3.1
     typescript: ^4.8.4
     wait-on: ^7.0.1
-    yaml: ^2.1.3
+    yaml: ^2.8.3
     zod: ^3.20.2
   bin:
     konfig: ./bin/run
@@ -27968,7 +27968,7 @@ __metadata:
     ts-jest: ^28.0
     tsup: ^6.2.3
     typescript: ^4.9.3
-    yaml: ^2.1.3
+    yaml: ^2.8.3
     zod: ^3.20.2
   languageName: unknown
   linkType: soft
@@ -40269,7 +40269,7 @@ __metadata:
     react-markdown: ^8.0.7
     remark-directive: ^2.0.1
     remark-directive-rehype: ^0.4.2
-    yaml: ^2.1.3
+    yaml: ^2.8.3
   languageName: unknown
   linkType: soft
 
@@ -41217,6 +41217,15 @@ __metadata:
   version: 2.2.0
   resolution: "yaml@npm:2.2.0"
   checksum: 28a354c3c32f2663b7f949c9700eb42dfda3e0a6a3ba5cd6d66cc37d9ff99fa5e988f8e73f71efe29ba5b561f65e9ad56cab544086f3100b80042d5c45cb4e5c
+  languageName: node
+  linkType: hard
+
+"yaml@npm:^2.8.3":
+  version: 2.8.3
+  resolution: "yaml@npm:2.8.3"
+  bin:
+    yaml: bin.mjs
+  checksum: ddff0e11c1b467728d7eb4633db61c5f5de3d8e9373cf84d08fb0cdee03e1f58f02b9f1c51a4a8a865751695addbd465a77f73f1079be91fe5493b29c305fd77
   languageName: node
   linkType: hard
 

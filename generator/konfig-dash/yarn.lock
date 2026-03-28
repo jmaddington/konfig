@@ -22828,6 +22828,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"handlebars@npm:^4.7.9":
+  version: 4.7.9
+  resolution: "handlebars@npm:4.7.9"
+  dependencies:
+    minimist: ^1.2.5
+    neo-async: ^2.6.2
+    source-map: ^0.6.1
+    uglify-js: ^3.1.4
+    wordwrap: ^1.0.0
+  dependenciesMeta:
+    uglify-js:
+      optional: true
+  bin:
+    handlebars: bin/handlebars
+  checksum: 22f8105a7e68e81aff2662bb434edf05f757d21d850731d71cec886d69c10cd33d3c43e34b2892968ec62de8241611851d3d0674c8ef324ea3e01dc66262faa9
+  languageName: node
+  linkType: hard
+
 "handler-agent@npm:0.2.0":
   version: 0.2.0
   resolution: "handler-agent@npm:0.2.0"
@@ -27751,7 +27769,7 @@ __metadata:
     find-yarn-workspace-root: ^2.0.0
     fs-extra: ^10.1.0
     globby: 11.1.0
-    handlebars: ^4.7.7
+    handlebars: ^4.7.9
     human-id: ^4.0.0
     ignore: ^5.2.0
     inquirer: ^8.2.5

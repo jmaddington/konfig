@@ -30,7 +30,7 @@
     "changeset:publish": "../../bash-scripts/publish.sh"
   },
   "dependencies": {
-    "axios": "0.27.2"
+    "axios": "1.13.5"
   },
   "devDependencies": {
     "@types/jest": "^29.2.4",
